@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-09T07:19:04.877Z",
+  "updatedAt": "2026-11-16T07:24:31.632Z",
   "topics": [
     {
       "id": "ai",
@@ -28,6 +28,16 @@
       ],
       "items": [
         {
+          "title": "This Week in AI: Jensen Huang exits Nvidia; OpenAI launches security tools - Forbes India",
+          "titleEn": "This Week in AI: Jensen Huang exits Nvidia; OpenAI launches security tools - Forbes India",
+          "summary": "来自 人工智能 监测网络的本周更新，请访问原文了解详情。",
+          "summaryEn": "This week’s update from the Artificial intelligence monitoring network. Open the source for full details.",
+          "source": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdmxjZVIwdG95cVJLa2FpVTJWMklrZ09DR05mWkthaTljai1kR3JDZWl5bTNscFRaNkE2RlFCQWFsWWJpNFJUU1RtYjllSnI3MHVqMTNGTmlCNnp5RlhwNkk1Q0dFTlNYR3hLeFFNUXNSamlJMXNIa0s0ZFMzdHNHMnVYclM0bGtmR1pYWHBaeFBZcFhYa0tTTmZlcU5lQnlfbXFDSTBKUy15RUo4bHNDQW9SUGxEblpjQkZ5N0JTaml4WWlzZF8xVmtIcFExLVZh?oc=5",
+          "publishedAt": "2026-11-13",
+          "kind": "新闻"
+        },
+        {
           "title": "Project Glasswing: Securing critical software for the AI era - Anthropic",
           "titleEn": "Project Glasswing: Securing critical software for the AI era - Anthropic",
           "summary": "来自 人工智能 监测网络的本周更新，请访问原文了解详情。",
@@ -35,16 +45,6 @@
           "source": "Google News RSS",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfQUdtMDZYaEtZV0JMSk1ZSzdqTl9mV3dQTnZYcVEzaHo4cV8yUEl2a25QMWRXenFTYUQ3NF9WakR5WXVwaDRTZC1ZYw?oc=5",
           "publishedAt": "2026-04-07",
-          "kind": "新闻"
-        },
-        {
-          "title": "Nvidia, Microsoft launch open AI security alliance — without OpenAI, Google, or Anthropic - The Verge",
-          "titleEn": "Nvidia, Microsoft launch open AI security alliance — without OpenAI, Google, or Anthropic - The Verge",
-          "summary": "来自 人工智能 监测网络的本周更新，请访问原文了解详情。",
-          "summaryEn": "This week’s update from the Artificial intelligence monitoring network. Open the source for full details.",
-          "source": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUEhnTlFzX2dSNDczWERZSl9IVm9xcnduNF9sV0FveE54Z3dLTmtJeDkxbWpuam5OejRUWjNJTzBySjF1cnBmbVpYWnlYNFhERVVaaGxxdWlCQzloUWEzU3BGZS1ET0tGRmJhMC0zcUlIVGxtLXY4NFd0Qm9qUXduenF6VzFoaUtqbzJzbTlvMFZYLTJsUGNvcjV1bWk2QmY1a05QTFZ3?oc=5",
-          "publishedAt": "2026-07-27",
           "kind": "新闻"
         },
         {
@@ -78,33 +78,33 @@
       ],
       "items": [
         {
-          "title": "S&P 500 Tumbles Most Since April 2025 on AI Fears: Markets Wrap - Bloomberg.com",
-          "titleEn": "S&P 500 Tumbles Most Since April 2025 on AI Fears: Markets Wrap - Bloomberg.com",
+          "title": "Morgan Stanley ‘Max Overweight’ Global Stocks on AI Cycle - Bloomberg.com",
+          "titleEn": "Morgan Stanley ‘Max Overweight’ Global Stocks on AI Cycle - Bloomberg.com",
           "summary": "来自 全球主要股市 监测网络的本周更新，请访问原文了解详情。",
           "summaryEn": "This week’s update from the Major global equities monitoring network. Open the source for full details.",
           "source": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaHBnOEludEdwalhTMXRiLWFQbk9RRVVIVGYzY3cwZUk4TmxLY1hnZExZQTZBTExfR2l2TmpJNXUwRWUwc21Jd0EzZklqc2hCbnRta19OU1lQV2NTdjhuNUZxaGQwaHlBZG51eG44WXFxNTNuX1FRYVluOGdaTFptSWRFY3J1ZTdMTlFzY3VmYVhkbDJH?oc=5",
-          "publishedAt": "2026-11-05",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeHdTZG14X3RFSFFCSzJ6VGlqaVdNekZxd0t5eXMzLWdjVHlhWjZkSndXSDV2RlZnWVBGdEtZaWxPakR6SjJWSUxSV0l6TGctTWowU25uQjdwWllDallCUnhENV9xeXJvM2RrYTdPSGxiNUtJbzlMZ0JvMUlwVzRQeUxmazFNZlM4alRDdHVhY01ZNnJqOHBtY0RIa2swSjBVV1BoWm5sQ0VubjF6NEVPeFhBNA?oc=5",
+          "publishedAt": "2026-11-16",
           "kind": "新闻"
         },
         {
-          "title": "Weekly market commentary - BlackRock",
-          "titleEn": "Weekly market commentary - BlackRock",
+          "title": "Morgan Stanley Calls for 'Maximum Overweight' on Global Stocks, Sees Another 15% Upside for S&P 500 - BigGo Finance",
+          "titleEn": "Morgan Stanley Calls for 'Maximum Overweight' on Global Stocks, Sees Another 15% Upside for S&P 500 - BigGo Finance",
           "summary": "来自 全球主要股市 监测网络的本周更新，请访问原文了解详情。",
           "summaryEn": "This week’s update from the Major global equities monitoring network. Open the source for full details.",
           "source": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWJDTjBBalYwVHVpc0VxV1BwRE1xeUt1RWlLQ1VJdnJQRXNnb3p6MnFNbjRBV0s0TnlldW4wSVIycFRQeVNISWJ3VV9wMWdjX1ZndE1Tc24tNzc0anNYWjl0SVBsRDhSa0dVTWlyVVYxX0w5b2JhTFB0Tm9Vb2FwYVZubTU1SVJlcy0zMEpXOEM4ZlhiSU1QazdVQVlldw?oc=5",
-          "publishedAt": "2026-11-02",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05Rlh3RnZhZ19ZT3VsSU1uY0RLcEU3R1NwQ0lvdmFQYWQ5RnlCUzBGSm5lbGtfYno1SFFaWmo5bEUxeGNUUWd0ZGVnZGRyWkxiamtKV1ZZNVllMTlDRDJlaElvXzVVUGFZMnFvc29KakRDdFBhcHc?oc=5",
+          "publishedAt": "2026-11-16",
           "kind": "新闻"
         },
         {
-          "title": "How the Largest Stock ETFs in the UK Performed - Morningstar",
-          "titleEn": "How the Largest Stock ETFs in the UK Performed - Morningstar",
+          "title": "How the Largest Stock ETFs in Finland Performed - Morningstar",
+          "titleEn": "How the Largest Stock ETFs in Finland Performed - Morningstar",
           "summary": "来自 全球主要股市 监测网络的本周更新，请访问原文了解详情。",
           "summaryEn": "This week’s update from the Major global equities monitoring network. Open the source for full details.",
           "source": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaU90VEFfaWhqVFJ4N2NEeGNMckc1SmEwdHFfMXA5ZWJVZHFxME5yR0hFUHMzeE5IVnBMLWZVR0lXekRreS1CanljYUJjWjRka244blBDNUVWNmtVa1lZTmw4RzhYSmx0WDJGUWZRQ01pVENNZ1dhalpzR2JSLXpGXzVrTQ?oc=5",
-          "publishedAt": "2026-07-03",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTkFyZ2FXSFhjc1pnd05GUmZZRTNTOFRtdzZIcnJ6Y3RRWnBmcU1tNmZBamNmOUUtNkt2ZmVRMWJQMUdmNTY1dU5kNm1GVlNpOFhrR3lDa01lMklzMnJFdTYtSFcyVUtuUXR0T1lNeE14NGtYYWdSRVRCbl9qdmVISlp3VllSN2FLR0E?oc=5",
+          "publishedAt": "2026-11-06",
           "kind": "新闻"
         }
       ]
@@ -152,13 +152,13 @@
           "kind": "新闻"
         },
         {
-          "title": "What Are Commodities in Trading? Examples & How to Invest - Britannica",
-          "titleEn": "What Are Commodities in Trading? Examples & How to Invest - Britannica",
+          "title": "Commodities Quick-Take - TD Economics",
+          "titleEn": "Commodities Quick-Take - TD Economics",
           "summary": "来自 国际主要大宗商品市场 监测网络的本周更新，请访问原文了解详情。",
           "summaryEn": "This week’s update from the Major global commodity markets monitoring network. Open the source for full details.",
           "source": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ESEFjM0wtQW9ZQnN2b0hHREZ6b2pmNFZ0QTd1emF1ald0ZDNmeGV3SC1Eb3EzRVlGVl9pN3ZzcDYzQXh0MVlhcFBuT1hPczllQTdpWC1CODVTTGh4QzgyTkdEMA?oc=5",
-          "publishedAt": "2026-10-17",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SaGpRRUlXc1g5RVFQOUZtekZDdVpVQkNCZk9JMWxtVE5aWV9PZVJFZTl0TVc4a2t4dWZvUGp3QTk0ZzhHczV0SF9mM0prWUlhbm81NEJOQ1VET1FDbkNsXw?oc=5",
+          "publishedAt": "2026-05-12",
           "kind": "新闻"
         }
       ]
@@ -182,16 +182,6 @@
       ],
       "items": [
         {
-          "title": "America's Newest UNESCO World Heritage Site Is a Swamp—and That's Exactly Why You Should Go - Smithsonian Magazine",
-          "titleEn": "America's Newest UNESCO World Heritage Site Is a Swamp—and That's Exactly Why You Should Go - Smithsonian Magazine",
-          "summary": "来自 风景与文化景观 监测网络的本周更新，请访问原文了解详情。",
-          "summaryEn": "This week’s update from the Scenery and cultural landscapes monitoring network. Open the source for full details.",
-          "source": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLVhCdVlncU5rbUpla1hMVE8xN3kzNmlIQy1kN0Y5TTZuSXo5LU9OSDFzLVk2c0VPd3VTVEFxbVBoV0t0eUg5UzFnRkFMSjd1QnMwcUk1R245OVMtRDdIcDd5UXlkMjJ1YzZZR3NvY1dfa3cwaEdzR1psUUxXeW90eWhEU2c2SmtQQTlWVUZVb0VySmRHYlM3WHpTclhKQWxOV3NXS1VtaTNDU3had3NPLV9rNmd5NGRwZU5IeEEtUWpZbVdSRG1UX245dWZmOWdfS3BJ?oc=5",
-          "publishedAt": "2026-11-05",
-          "kind": "新闻"
-        },
-        {
           "title": "Facing major threats, six new sites join UNESCO’s List of World - UNESCO",
           "titleEn": "Facing major threats, six new sites join UNESCO’s List of World - UNESCO",
           "summary": "来自 风景与文化景观 监测网络的本周更新，请访问原文了解详情。",
@@ -202,13 +192,23 @@
           "kind": "新闻"
         },
         {
-          "title": "Enhancing UNESCO designated sites as Learning Landscapes - Unesco",
-          "titleEn": "Enhancing UNESCO designated sites as Learning Landscapes - Unesco",
+          "title": "Enhancing UNESCO designated sites as Learning Landscapes - UNESCO",
+          "titleEn": "Enhancing UNESCO designated sites as Learning Landscapes - UNESCO",
           "summary": "来自 风景与文化景观 监测网络的本周更新，请访问原文了解详情。",
           "summaryEn": "This week’s update from the Scenery and cultural landscapes monitoring network. Open the source for full details.",
           "source": "Google News RSS",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVVpybXVMbl9EVlhWNWM1dUJYTWJCUEM2cVpmanFrX2VhOHpkOEIzMklmN19FaE41eWhsZ05ldUppckhxVFZIQS1iN2dQR3RJS0lhTFhzSzBGbTFldXpYM1lrM2dxQktWZXdOYjdtRC1CTk5pSEhZa1puRy1odWJRMEhwVEFTUDlrWTNYU0RKWmwxUQ?oc=5",
           "publishedAt": "2026-07-03",
+          "kind": "新闻"
+        },
+        {
+          "title": "South Sudan validates emergency World Heritage nomination of the Boma-Badingilo Migratory Landscape - UNESCO",
+          "titleEn": "South Sudan validates emergency World Heritage nomination of the Boma-Badingilo Migratory Landscape - UNESCO",
+          "summary": "来自 风景与文化景观 监测网络的本周更新，请访问原文了解详情。",
+          "summaryEn": "This week’s update from the Scenery and cultural landscapes monitoring network. Open the source for full details.",
+          "source": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmhkeFh2MmxsSHBIcllsT0VhS1dRSnFMM19Kdl9LVDVldGltV09MUzFCM0FvTE5ubF9BUEliRWFQV3lDaUdOald1d3hqbDhEQzJZSVltbVpibS0yUGpPQkxxU2J5VFExdnRySmdiUDdleFhXQWlwS3lnUGhFTjU1Z1VVS2FSQWlCalBKMXVvVTdKcEpBRGRkN0VDN3JhUzdDczhpQmVPaVlxclRnS0lqT21pSzVBbXh4ZTVweTNldDZvZVl6Unc?oc=5",
+          "publishedAt": "2026-02-13",
           "kind": "新闻"
         }
       ]
