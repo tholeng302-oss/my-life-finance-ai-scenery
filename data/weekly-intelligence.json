@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:08:00.108Z",
+  "updatedAt": "2026-12-14T14:58:21.389Z",
   "topics": [
     {
       "id": "ai",
@@ -28,6 +28,16 @@
       ],
       "items": [
         {
+          "title": "Nvidia, Microsoft and OpenAI Form \"Interoperable Context\" Coalition, Aiming to Let AI Agent Data Travel Across Platforms - BigGo Finance",
+          "titleEn": "Nvidia, Microsoft and OpenAI Form \"Interoperable Context\" Coalition, Aiming to Let AI Agent Data Travel Across Platforms - BigGo Finance",
+          "summary": "来自 人工智能 监测网络的本周更新，请访问原文了解详情。",
+          "summaryEn": "This week’s update from the Artificial intelligence monitoring network. Open the source for full details.",
+          "source": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SSmxVOVNQb3o5dlM1eVZiOEs1aE12QTQyU2JoWkFBTFFKeWZ2NDl0RURLMmpVU3ZhLU4tTEllZVg5NndVcm51YnBvUkY2eFpta3JVbGxDN1VfanE4NTRKTVI0Ump4WFVjRzRvTVFwbk9rZ29qX3c?oc=5",
+          "publishedAt": "2026-12-07",
+          "kind": "新闻"
+        },
+        {
           "title": "Artificial Intelligence Stocks: The 10 Best AI Companies | Investing - US News Money",
           "titleEn": "Artificial Intelligence Stocks: The 10 Best AI Companies | Investing - US News Money",
           "summary": "来自 人工智能 监测网络的本周更新，请访问原文了解详情。",
@@ -45,16 +55,6 @@
           "source": "Google News RSS",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtMmxHVWczUjVVZHJKMVk2VkxxRlFfTllUTEhhaU5iRmFPczAwTHZRUTI2d2NQUE4zaFdZRDltbExwa2M3V3ZNX1lFVWtBXzNoODZ0UXlLYlhyRl9DblFTNXNLM2JSbEVFLWI3cm15LXc5ZUNST2tLaWpxTkc?oc=5",
           "publishedAt": "2026-11-30",
-          "kind": "新闻"
-        },
-        {
-          "title": "‘Cleared for Takeoff’ in AI. Anthropic, OpenAI & Nvidia. ARD #204 - AI: Reset to Zero",
-          "titleEn": "‘Cleared for Takeoff’ in AI. Anthropic, OpenAI & Nvidia. ARD #204 - AI: Reset to Zero",
-          "summary": "来自 人工智能 监测网络的本周更新，请访问原文了解详情。",
-          "summaryEn": "This week’s update from the Artificial intelligence monitoring network. Open the source for full details.",
-          "source": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9KUmhvNFhNUWF1Ynd5SHF2THVwTkRxclRrQTFWQWQtcHJjWTNXNEgyOWhCUG13bURrZmE2azhld0xYcVJya0U1TVlWUmY2Q2ZQR1BNZW40cnhPRUtLYnlPazlfWGJmRE9OVkJnZEJMR3pDN1dFZzNLUmlwMFE?oc=5",
-          "publishedAt": "2026-11-11",
           "kind": "新闻"
         }
       ]
@@ -78,6 +78,16 @@
       ],
       "items": [
         {
+          "title": "How the Largest Stock ETFs in the UK Performed - Morningstar",
+          "titleEn": "How the Largest Stock ETFs in the UK Performed - Morningstar",
+          "summary": "来自 全球主要股市 监测网络的本周更新，请访问原文了解详情。",
+          "summaryEn": "This week’s update from the Major global equities monitoring network. Open the source for full details.",
+          "source": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaU90VEFfaWhqVFJ4N2NEeGNMckc1SmEwdHFfMXA5ZWJVZHFxME5yR0hFUHMzeE5IVnBMLWZVR0lXekRreS1CanljYUJjWjRka244blBDNUVWNmtVa1lZTmw4RzhYSmx0WDJGUWZRQ01pVENNZ1dhalpzR2JSLXpGXzVrTQ?oc=5",
+          "publishedAt": "2026-12-04",
+          "kind": "新闻"
+        },
+        {
           "title": "Equal weight ETFs: reducing market concentration - Invesco",
           "titleEn": "Equal weight ETFs: reducing market concentration - Invesco",
           "summary": "来自 全球主要股市 监测网络的本周更新，请访问原文了解详情。",
@@ -88,23 +98,13 @@
           "kind": "新闻"
         },
         {
-          "title": "Japan and Emerging Markets lead global equities as market leadership shifts in 2026 - IFA Magazine",
-          "titleEn": "Japan and Emerging Markets lead global equities as market leadership shifts in 2026 - IFA Magazine",
+          "title": "A Midsummer Check-In on Global Stocks - Fisher Investments",
+          "titleEn": "A Midsummer Check-In on Global Stocks - Fisher Investments",
           "summary": "来自 全球主要股市 监测网络的本周更新，请访问原文了解详情。",
           "summaryEn": "This week’s update from the Major global equities monitoring network. Open the source for full details.",
           "source": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVUw5YURsNldfQV9xdjkzZHZRVTVSbExFSkYxQVhoNmFuMXFDa0ZwX3kxT0RvZ2V1LWJSdUxvVGo2cjZRVmxiOVRoVXpWNm1LbnVwY3pqUUNQUS04R09xSVhkbW14dVpZdkNFdUdVSUtFRGRfc3lVNC1SVzk2WmRmenlNemM3VUlLbWM4ZzBTQkZWajlsVWxsS2RVcTZzTHJIQm5fNk1ncy02QlJ5?oc=5",
-          "publishedAt": "2026-12-06",
-          "kind": "新闻"
-        },
-        {
-          "title": "Top 10 best-selling ETFs of 2026 - Fidelity International",
-          "titleEn": "Top 10 best-selling ETFs of 2026 - Fidelity International",
-          "summary": "来自 全球主要股市 监测网络的本周更新，请访问原文了解详情。",
-          "summaryEn": "This week’s update from the Major global equities monitoring network. Open the source for full details.",
-          "source": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd0o5akh3ai1FcVpxSXhsR0dLLUpKUkljWmJ4TktjNTRoSklpZHFNYVAtZnNDbGlIUkFBcXUtTzVNcmNsQ054UURTc0tHTUFHbXl2NVBtQWJpd2xKMHozTTV2RldTQkVHUlNTaGtQQkZuNjFEWmFJVXVjX2hfckhSNGhMeF9TUENyOUJ3blB4T2lnT2xQZ09hSnp3RHgyTF9hZTdEVXN3VTNPYVBpVjFTcVNHVGNwbU5uNnk0?oc=5",
-          "publishedAt": "2026-12-03",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNVN2Q3MtRFJfSDdhMVVXa0ZrSHlKUGhZdjYzSXhtdmpSbGIyUkhjMGRLbUJYOVZaR3hmQUprLVZ5WlduUDNqNGxpVEhmNjdEZTNsb3d1TmVjOE9VcTZPdnV6RmQwT1RvRktZOVBVYVZtajJpOFZiNXNCRkJKdEg1d0N2ZXA3ZU05cWRTLW5kaVFxdmZBd1d5d2FySXhzNV9lcjdRLXYzVQ?oc=5",
+          "publishedAt": "2026-08-18",
           "kind": "新闻"
         }
       ]
@@ -132,16 +132,6 @@
       ],
       "items": [
         {
-          "title": "Why Some Investors Look Beyond Stocks: Understanding the Role of Physical Commodities - Vocal",
-          "titleEn": "Why Some Investors Look Beyond Stocks: Understanding the Role of Physical Commodities - Vocal",
-          "summary": "来自 国际主要大宗商品市场 监测网络的本周更新，请访问原文了解详情。",
-          "summaryEn": "This week’s update from the Major global commodity markets monitoring network. Open the source for full details.",
-          "source": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVlFuZVpNVmRLNTBQb1FFQUJkbWpkbHpCTVVUQzI3UjE2Rm1tUkE0WUlFaTd6MXdONm5tMFV3cTN0WkZVbXBEZkwzZV9zdjVycXNfQUF6Z3ZSZVZJMFZrVVZNaVVxUnRxRlVicHdUNkZBX2tENU9NbnB0YkctYUVySkowUFlGaGRmWk9QZWx6LW1TUnBFQTNILXdfeVB3MGxNay1QUWdjRVNpanByNENBeQ?oc=5",
-          "publishedAt": "2026-12-02",
-          "kind": "新闻"
-        },
-        {
           "title": "Commodity prices to hit record highs before easing through 2027 - Oxford Economics",
           "titleEn": "Commodity prices to hit record highs before easing through 2027 - Oxford Economics",
           "summary": "来自 国际主要大宗商品市场 监测网络的本周更新，请访问原文了解详情。",
@@ -159,6 +149,16 @@
           "source": "Google News RSS",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX0xRR19WY01QTTBMMTAxWHVMSUZEUzRtWnJ4QTNYN0RXNXRrOWE1OGZWVGZjcHpJY3hkOEc2dmw4QnM2SGw5M2ZVWGkwSm5UWjZHRk41ZjlISlJtYU9PNlExRURpNWdZSmNTaUZIZ1dhNm9pdklxYmFQVzVYb0g2dE1Za1BjRmFMQUc4V3U0dndCTWhVNC1tcjNTT3NJVzVqcVl3dmdHNWpQTklFV3c?oc=5",
           "publishedAt": "2026-11-26",
+          "kind": "新闻"
+        },
+        {
+          "title": "The Commodity Markets Outlook in eight charts - World Bank Blogs",
+          "titleEn": "The Commodity Markets Outlook in eight charts - World Bank Blogs",
+          "summary": "来自 国际主要大宗商品市场 监测网络的本周更新，请访问原文了解详情。",
+          "summaryEn": "This week’s update from the Major global commodity markets monitoring network. Open the source for full details.",
+          "source": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVjBXRzlVTHN6ZjNNcWRTRU0xMFRlaG5uUVhkUzRacEdrUURuWnJqVnZoME1oNHRva3hsT1JDZElEN0VrVmt4WWNEY1oyUVppbllWbUdPRG1ROHYzQXYxUWZYOXJQS3p5SkZpQnhpcWlUNVRFM2xfM1NnOWlYX0FJRnJPdzI2NVRicVkxNWFrakJxaXZDSTA4QQ?oc=5",
+          "publishedAt": "2026-04-30",
           "kind": "新闻"
         }
       ]
@@ -182,16 +182,6 @@
       ],
       "items": [
         {
-          "title": "America's Newest UNESCO World Heritage Site Is a Swamp—and That's Exactly Why You Should Go - Smithsonian Magazine",
-          "titleEn": "America's Newest UNESCO World Heritage Site Is a Swamp—and That's Exactly Why You Should Go - Smithsonian Magazine",
-          "summary": "来自 风景与文化景观 监测网络的本周更新，请访问原文了解详情。",
-          "summaryEn": "This week’s update from the Scenery and cultural landscapes monitoring network. Open the source for full details.",
-          "source": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLVhCdVlncU5rbUpla1hMVE8xN3kzNmlIQy1kN0Y5TTZuSXo5LU9OSDFzLVk2c0VPd3VTVEFxbVBoV0t0eUg5UzFnRkFMSjd1QnMwcUk1R245OVMtRDdIcDd5UXlkMjJ1YzZZR3NvY1dfa3cwaEdzR1psUUxXeW90eWhEU2c2SmtQQTlWVUZVb0VySmRHYlM3WHpTclhKQWxOV3NXS1VtaTNDU3had3NPLV9rNmd5NGRwZU5IeEEtUWpZbVdSRG1UX245dWZmOWdfS3BJ?oc=5",
-          "publishedAt": "2026-11-05",
-          "kind": "新闻"
-        },
-        {
           "title": "South Sudan’s Boma–Badingilo Migratory Landscape Named Country’s First UNESCO World Heritage Site - Rainforest Trust",
           "titleEn": "South Sudan’s Boma–Badingilo Migratory Landscape Named Country’s First UNESCO World Heritage Site - Rainforest Trust",
           "summary": "来自 风景与文化景观 监测网络的本周更新，请访问原文了解详情。",
@@ -202,12 +192,22 @@
           "kind": "新闻"
         },
         {
-          "title": "Udayagiri Caves in Madhya Pradesh Added to UNESCO World Heritage Tentative List - York Daily Record",
-          "titleEn": "Udayagiri Caves in Madhya Pradesh Added to UNESCO World Heritage Tentative List - York Daily Record",
+          "title": "America's Newest UNESCO World Heritage Site Is a Swamp—and That's Exactly Why You Should Go - Smithsonian Magazine",
+          "titleEn": "America's Newest UNESCO World Heritage Site Is a Swamp—and That's Exactly Why You Should Go - Smithsonian Magazine",
           "summary": "来自 风景与文化景观 监测网络的本周更新，请访问原文了解详情。",
           "summaryEn": "This week’s update from the Scenery and cultural landscapes monitoring network. Open the source for full details.",
           "source": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQWlkVGZjS0hoNVlwQnprc3lpYmp1MThtVlRLQnRodmpnQWo2ak9HQWJBcHRwdjFfUDlTakZDVk5SRFp5Z0hkMWo1SGI3UVV6SDR2eFFJX3BCTWJ2ZUtiaXRlTnBzNFFWN2p6OHRYUkVxUU5xa3JsVEpNZ0xtRW92UHFBOHRRanRrc19UczRROUFUb1lldWJDNEFuMnY3WmVJQU9meWlWSHBYdzNfTUJjTndFQVp1WTNVNzFkLXRXLVNPMG9ZV1E?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLVhCdVlncU5rbUpla1hMVE8xN3kzNmlIQy1kN0Y5TTZuSXo5LU9OSDFzLVk2c0VPd3VTVEFxbVBoV0t0eUg5UzFnRkFMSjd1QnMwcUk1R245OVMtRDdIcDd5UXlkMjJ1YzZZR3NvY1dfa3cwaEdzR1psUUxXeW90eWhEU2c2SmtQQTlWVUZVb0VySmRHYlM3WHpTclhKQWxOV3NXS1VtaTNDU3had3NPLV9rNmd5NGRwZU5IeEEtUWpZbVdSRG1UX245dWZmOWdfS3BJ?oc=5",
+          "publishedAt": "2026-11-05",
+          "kind": "新闻"
+        },
+        {
+          "title": "Udayagiri Caves in Madhya Pradesh Added to UNESCO World Heritage Tentative List - The Detroit News",
+          "titleEn": "Udayagiri Caves in Madhya Pradesh Added to UNESCO World Heritage Tentative List - The Detroit News",
+          "summary": "来自 风景与文化景观 监测网络的本周更新，请访问原文了解详情。",
+          "summaryEn": "This week’s update from the Scenery and cultural landscapes monitoring network. Open the source for full details.",
+          "source": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb1JsNmJyNkotVVpjMjBZMGItQl9OQnpaNTRrdXJLM2gzZXltOGRjaG9JaUFJWlpxRHl3NmVCMVV5VkJHMkV0d0pYQ2hnREJzc3oxUHhmUUduek84MXBuREFycWVxa2htZm01UkZjWEppNG1yckJkdEZ3cDVfYmtNNHFWS2ZmU29KWTA2UkJHZlBnWGdINUVxVW5SODN1X0tvNnFmTzlPWVRtQzlocVgxZXM1ZDlZSl9CQ2lQU0pDZXhpeGZkUmk5OTlFNEZEMFky?oc=5",
           "publishedAt": "2026-11-23",
           "kind": "新闻"
         }
